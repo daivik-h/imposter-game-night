@@ -13,7 +13,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Imposter🤫 Desi Game Club",
+  title: "🤫Imposter🤫 Desi Game Club",
   description: "A thrilling social deduction word game. Players get a secret word, while the hidden Imposter must blend in without knowing it. Take turns giving clues, or play Hard Mode where the Imposter doesn't know their identity and receives a similar—but different—word!",
 };
 
